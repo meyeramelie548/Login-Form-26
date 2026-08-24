@@ -1,0 +1,103 @@
+input:-webkit-autofill,
+input:-webkit-autofill:hover
+input:-webkit-autofill:focus {
+  -webkit-box-shadow:000 px 1000px #00000000 inset !important;
+  -webkit-text-fill-color: aqua !important;
+  transition: background-color 5000s ease-in-out 0s;}
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Manrope", sans-serif;
+}
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: url(LoginW.webp);
+  background-position: center;
+  background-size: cover;
+}
+section{
+  background-color: transparent;
+  border: 2px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  width: 420px;
+  border-radius: 20px;
+}
+section h1{
+ font-size: 30px;
+ text-align: center;
+ color: #fff;
+ margin-bottom: 20px;  
+}
+.input-box{
+  width: 100%;
+  position: relative;
+  margin-bottom: 25px;
+}
+.input-box input{
+  color: aqua;
+  width: 100%;
+  padding: 15px;
+  border-radius: 25px;
+  outline: none;
+  background-color: transparent;
+  border: 2px solid rgba(255,255,255,0.2);
+  padding-right: 40px;
+}
+.input-box input::placeholder{
+  color: #fff;
+}
+.input-box .icon {
+  position: absolute;
+  transform: translateY(-50%);
+  right: 20px;
+  top: 50%;
+  color: #fff;
+}
+.remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #fff;
+  margin-bottom: 25px;
+}
+.remember-forgot a, .register-link p a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.5s;
+  font-weight: bold;
+}
+.remember-forgot a:hover, .register-link p a:hover {
+  text-decoration: underline;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 15px;
+  border-radius: 25px;
+  outline: none;
+  border: 0;
+  font-weight: bold;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: 0.5s;
+}
+.login-btn:hover {
+  background-color: transparent;
+  border: 2px solid rgba(255,255,255,0.2);
+  color: #fff;
+}
+.register-link p {
+  text-align: center;
+  margin-top: 25px;
+  color: #fff;
+  font-size: 14px;
+}
